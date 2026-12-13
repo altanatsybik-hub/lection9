@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Итоговый конспект семестра · Frontend Course</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#hero" class="brand">
+      <div class="brand-mark">WEB</div>
+      <div class="brand-text">
+        <b>FRONTEND COURSE</b>
+        <span>Итоги семестра · 9 лекций</span>
+      </div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="Открыть меню">
+      <span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#lectures">Все лекции</a>
+      <a href="#internet">Интернет</a>
+      <a href="#data">API и Ошибки</a>
+      <a href="#map">Карьера</a>
+      <a href="#quiz" class="nav-cta">Итоговый тест</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Конспект семестра · Модули 01–09</div>
+          <h1>Весь путь во <span class="grad-text">фронтенде</span> за один семестр</h1>
+          <p class="lead">
+            Краткая выжимка всех пройденных тем: от базовых тегов HTML, семантики и доступности до компонентного подхода, асинхронных запросов fetch, работы с Git и публикации сайта в интернет.
+          </p>
+          <div class="hero-actions">
+            <a href="#lectures" class="btn btn-primary">Открыть лекции →</a>
+            <a href="#quiz" class="btn btn-ghost">Пройти тест семестра</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b>9</b><span>лекций за семестр</span></div>
+            <div class="stat"><b>5</b><span>вопросов в тесте</span></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="hero-card">
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span class="dot r"></span>
+                <span class="dot a"></span>
+                <span class="dot g"></span>
+                <span class="terminal-title">semester-summary.js</span>
+              </div>
+              <div class="terminal-body">
+                <div class="tline"><span class="tc">// Итоги пройденного курса</span></div>
+                <div class="tline"><span class="tk">const</span> <span class="tf">semester</span> = {</div>
+                <div class="tline">&nbsp;&nbsp;base: [<span class="ts">'HTML5'</span>, <span class="ts">'CSS3'</span>, <span class="ts">'JS ES6+'</span>],</div>
+                <div class="tline">&nbsp;&nbsp;skills: [<span class="ts">'A11y'</span>, <span class="ts">'Fetch/JSON'</span>, <span class="ts">'Git'</span>],</div>
+                <div class="tline">&nbsp;&nbsp;deploy: <span class="ts">'GitHub Pages / Netlify'</span>,</div>
+                <div class="tline">&nbsp;&nbsp;status: <span class="ts">'Готов к реальным проектам'</span></div>
+                <div class="tline">}; <span class="cursor"></span></div>
+              </div>
+            </div>
+            <div class="hero-note" style="margin-top: 16px; font-size: 0.9rem; color: var(--muted);">
+              <b>Главный принцип:</b>
+              <span>разделение ответственности — HTML отвечает за структуру, CSS за внешний вид, а JavaScript за поведение и данные.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lectures" class="reveal">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">База знаний · Лекции 01–09</div>
+          <h2>Краткий конспект всех лекций</h2>
+          <p class="lead">Выберите нужный пункт в списке, чтобы открыть ключевые тезисы и шпаргалки с кодом.</p>
+        </div>
+
+        <div class="spec-layout">
+          <div class="spec-list" id="lectureList" role="tablist"></div>
+          <div class="card spec-detail" id="lectureDetail"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="internet" class="reveal">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">От кабеля до пикселя</div>
+          <h2>Как браузер загружает страницу</h2>
+          <p class="lead">Кликните по шагу в шкале, чтобы вспомнить путь HTTP-запроса и процесс построения DOM.</p>
+        </div>
+
+        <div class="flow-list" id="netFlow" role="tablist"></div>
+        <div class="flow-detail" id="netDetail"></div>
+
+        <div class="grid-2" style="margin-top: 30px;">
+          <div class="card hoverable">
+            <span class="badge cyan">Доступность (A11y)</span>
+            <h3 style="margin-top: 10px;">Семантика и ARIA</h3>
+            <p style="color:var(--muted); font-size: .9rem; margin-top: 6px;">Используйте <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;button&gt;</code>, осмысленный <code>alt</code> для картинок и атрибуты <code>aria-expanded</code>.</p>
+          </div>
+          <div class="card hoverable">
+            <span class="badge lime">Git и Деплой</span>
+            <h3 style="margin-top: 10px;">Публикация в сеть</h3>
+            <p style="color:var(--muted); font-size: .9rem; margin-top: 6px;">Цикл: <code>git add .</code> → <code>git commit -m "..."</code> → <code>git push</code>. Пути к файлам пишем без слеша в начале.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="data" class="reveal">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Работа с сервером</div>
+          <h2>fetch, JSON и две главные ловушки</h2>
+          <p class="lead">Помните: <code>fetch</code> отклоняет промис только при обрыве сети. Статусы 404 и 500 нужно проверять вручную через <code>response.ok</code>.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <span class="badge amber">Правила JSON</span>
+            <h3 style="margin-top: 10px;">Общий язык клиента и сервера</h3>
+            <ul style="color:var(--muted); font-size: .9rem; margin: 12px 0 0 18px; line-height: 1.8;">
+              <li>Ключи и строки — <b>только в двойных кавычках</b>.</li>
+              <li>Числа, <code>true</code>, <code>false</code>, <code>null</code> — без кавычек.</li>
+              <li>Запрещены комментарии и запятая после последнего элемента.</li>
+              <li><code>JSON.parse()</code> — из строки в объект, <code>JSON.stringify()</code> — обратно.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="code-panel">
+              <div class="code-head">
+                <span>safeFetch.js · Эталонный шаблон</span>
+                <button type="button" class="copy-btn" data-copy="fetchTemplate">Скопировать</button>
+              </div>
+              <pre id="fetchTemplate">async function loadUser(login) {
+  try {
+    const res = await fetch(`https://api.github.com/users/${login}`);
+    if (!res.ok) throw new Error(`HTTP ошибка: ${res.status}`);
+    return await res.json();
+  } catch (err) {
+    console.error('Сбой загрузки:', err);
+    return null;
+  }
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="map" class="reveal">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Развитие в профессии</div>
+          <h2>Карьерная лестница фронтендера</h2>
+          <p class="lead">Нажмите на нужный уровень, чтобы посмотреть зону ответственности и необходимые навыки.</p>
+        </div>
+
+        <div class="ladder" id="ladder" role="tablist"></div>
+      </div>
+    </section>
+
+    <section id="quiz" class="reveal">
+      <div class="wrap">
+        <div class="section-head" style="text-align: center;">
+          <div class="eyebrow">Итоговая проверка</div>
+          <h2>Тест по всем лекциям семестра</h2>
+          <p class="lead" style="margin: 0 auto;">5 главных вопросов по HTML, CSS, доступности, JS и Git.</p>
+        </div>
+
+        <div class="quiz-shell">
+          <div class="quiz-top">
+            <span class="quiz-count" id="quizCount">Вопрос 1 / 5</span>
+            <div class="quiz-progress"><i id="quizBar"></i></div>
+            <span class="quiz-count" id="quizScore">Верно: 0</span>
+          </div>
+
+          <div class="card quiz-card" id="quizCard"></div>
+
+          <div class="quiz-actions">
+            <button type="button" class="btn btn-ghost" id="quizRestart">Начать заново</button>
+            <button type="button" class="btn btn-primary" id="quizNext" disabled>Следующий вопрос →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <b>FRONTEND COURSE · Итоговый проект</b>
+        <p style="margin-top: 6px;">9 лекций, Цыбикова Алтана Доржиевна.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Наверх</a>
+        <a href="#lectures">Лекции</a>
+        <a href="#data">API и Fetch</a>
+        <a href="#quiz">Тест</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
